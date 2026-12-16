@@ -2,7 +2,7 @@
 
 <img src="./profile/hero.svg" alt="Arindam Mahapatra, Generative AI Intern. I build AI that has to show its work." width="100%" />
 
-**[Live demo](https://tessera-pi-snowy.vercel.app)** · **[LinkedIn](https://www.linkedin.com/in/arindam-mahapatra-996305280/)** · **[Email](mailto:mahapatraarindam4@gmail.com)**
+**[Live demo](https://tessera-pi-snowy.vercel.app)** · **[LinkedIn](https://www.linkedin.com/in/arindam-mahapatra/)** · **[Email](mailto:mahapatraarindam4@gmail.com)**
 
 </div>
 
