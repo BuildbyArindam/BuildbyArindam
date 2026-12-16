@@ -51,10 +51,10 @@ flowchart LR
 ## Languages
 
 <div align="center">
-<img src="./profile/languages.svg" alt="Languages in my repositories by file count: Python 2,664, TypeScript 476, C++ 208, JavaScript 108, SQL 54, Java 32, Jupyter 12, CSS 11, Shell 11, HTML 7" width="100%" />
+<img src="./profile/languages.svg" alt="Share of code by language: Python 71.7%, TypeScript 17.5%, C++ 3.3%, JavaScript 2.4%, SQL 1.9%, Java 1.0%, CSS 0.9%, Jupyter 0.7%, HTML 0.3%, Shell 0.2%" width="100%" />
 </div>
 
-<sub>Code files across my projects and coding log, counted 16 December 2026.</sub>
+<sub>Share of non-blank lines of code across my projects and coding log, counted 16 December 2026.</sub>
 
 ## Toolbox
 
