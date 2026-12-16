@@ -2,7 +2,7 @@
 
 <img src="./profile/hero.svg" alt="Arindam Mahapatra, Generative AI Intern. I build AI that has to show its work." width="100%" />
 
-**[Live demo](https://tessera-pi-snowy.vercel.app)** · **[LinkedIn](https://www.linkedin.com/in/arindam-mahapatra/)** · **[Email](mailto:mahapatraarindam4@gmail.com)**
+**[Live demo](https://tessera-pi-snowy.vercel.app)** · **[LinkedIn](https://www.linkedin.com/in/arindam-mahapatra-996305280/)** · **[Email](mailto:mahapatraarindam4@gmail.com)**
 
 </div>
 
@@ -48,11 +48,18 @@ flowchart LR
 | [Water Conservation Assistant](https://github.com/BuildbyArindam/Smart-Water-Conservation-Assistant) | Browser app for tracking water use | JavaScript |
 | [Daily Coding Log](https://github.com/BuildbyArindam/Daily-Coding-Log) | DSA practice with notes on approach and complexity | Python, C++, Java, SQL |
 
+## Languages
+
+<div align="center">
+<img src="./profile/languages.svg" alt="Languages in my repositories by file count: Python 2,664, TypeScript 476, C++ 208, JavaScript 108, SQL 54, Java 32, Jupyter 12, CSS 11, Shell 11, HTML 7" width="100%" />
+</div>
+
+<sub>Code files across my projects and coding log, counted 16 December 2026.</sub>
+
 ## Toolbox
 
 | Area | Tools |
 |:--|:--|
-| Languages | Python, SQL |
 | Machine learning | scikit-learn, XGBoost, LightGBM, SHAP |
 | Deep learning | PyTorch, TensorFlow |
 | Data and apps | Pandas, NumPy, FastAPI, Streamlit |
