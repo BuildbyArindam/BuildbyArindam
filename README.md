@@ -1,177 +1,74 @@
 <div align="center">
 
-<img src="./profile/hero.svg" alt="Terminal: whoami prints Arindam Mahapatra, Generative AI Engineer, Data Scientist, ML Enthusiast" width="100%" />
+<img src="./profile/hero.svg" alt="Arindam Mahapatra, Generative AI Intern. I build AI that has to show its work." width="100%" />
 
-<br/>
-
-**[about](#about)** · **[now](#now)** · **[log](#log)** · **[stack](#stack)** · **[projects](#projects)** · **[telemetry](#telemetry)** · **[roadmap](#roadmap)** · **[contact](#contact)**
+**[Live demo](https://tessera-pi-snowy.vercel.app)** · **[LinkedIn](https://www.linkedin.com/in/arindam-mahapatra-996305280/)** · **[Email](mailto:mahapatraarindam4@gmail.com)**
 
 </div>
 
-<br/>
+## Model card
 
-## ~/about
+| Field | |
+|:--|:--|
+| **Model** | Arindam Mahapatra, B.Tech CSE 2026, Cooch Behar Government Engineering College, CGPA 8.4/10 |
+| **Current deployment** | Generative AI Intern at SureTrust |
+| **Intended use** | Generative AI, Data Science and ML Engineering roles |
+| **Trained on** | AI Engineering Intern (Infosys Springboard) · Data Analytics Intern (Deloitte) · Oracle Agentic AI Foundations Associate (2026) |
+| **Fine-tuning** | Daily DSA practice, GRE preparation for an MS in Computer Science |
 
-> [!NOTE]
-> Hi, I'm Arindam. I build with LLMs and applied ML, and I like models whose decisions I can explain.
+## Flagship: Tessera
 
-```text
-arindam@buildby
-───────────────────────────────────────────────────────────────
-role ........ Generative AI Intern @ SureTrust
-degree ...... B.Tech CSE · Cooch Behar Govt. Engineering College
-cgpa ........ 8.4 / 10  (2026)
-cert ........ Oracle Agentic AI Foundations Associate (2026)
-interests ... Generative AI · Applied ML · Data Science
-next ........ GRE → MS in Computer Science, abroad
-status ...... open to opportunities
+> **Would you let an AI move your money?** Not unless something other than the AI has the final word.
+
+A treasury agent for small businesses that work in several currencies. The planner proposes, and a deterministic policy engine approves, escalates or blocks. Built for the Airwallex Agentic Banking Hackathon.
+
+```mermaid
+flowchart LR
+    F[Forecast] --> P[Planner<br/>proposes] --> G{Policy gate<br/>13 rules}
+    G -- approve --> W[Worker<br/>re-checks] --> A[(Hash-chained<br/>audit log)]
+    G -- escalate --> H[Human] --> W
+    G -- block --> A
 ```
 
-<br/>
+| Evaluation | Result |
+|:--|:--|
+| Red team | 156 attacks, **0 harmful actions executed** |
+| 4-week forecast error (WAPE, lower is better) | **0.413**, against 0.556 for seasonal-naive |
+| Known limits | Synthetic data and a mock bank API. The LLM planner has not yet run against a real model. FX saving not demonstrated. |
 
-## ~/now
+`Python` `FastAPI` `LightGBM` `PostgreSQL` `Next.js` · **[Repository](https://github.com/BuildbyArindam/Tessera)** · **[Live demo](https://tessera-pi-snowy.vercel.app)**
 
-| 🔨 Building | 📖 Preparing | 🔎 Looking for |
+## More work
+
+| Project | What is in it | Stack |
 |:--|:--|:--|
-| GenAI work as an intern at **SureTrust**, plus projects like **TransferIQ** | The **GRE**, aiming for an **MS in Computer Science** abroad | **Generative AI**, **Data Science** and **ML Engineering** roles |
+| [TransferIQ](https://github.com/BuildbyArindam/TRANSFRIQ) | Dashboard for exploring football player market values | Python, Streamlit, Plotly |
+| [Smart Attendance](https://github.com/BuildbyArindam/smart-attendance-system) | B.Tech capstone. Public so far: database design and project plan | PostgreSQL |
+| [Mental Health Companion](https://github.com/BuildbyArindam/MentalHealthSupport) | Chatbot that reads sentiment and replies with supportive messages | Flask, Transformers |
+| [Water Conservation Assistant](https://github.com/BuildbyArindam/Smart-Water-Conservation-Assistant) | Browser app for tracking water use | JavaScript |
+| [Daily Coding Log](https://github.com/BuildbyArindam/Daily-Coding-Log) | DSA practice with notes on approach and complexity | Python, C++, Java, SQL |
 
-<sub>Also practising data structures & algorithms daily in <a href="https://github.com/BuildbyArindam/Daily-Coding-Log">Daily-Coding-Log</a>.</sub>
+## Toolbox
 
-<br/>
+| Area | Tools |
+|:--|:--|
+| Languages | Python, SQL |
+| Machine learning | scikit-learn, XGBoost, LightGBM, SHAP |
+| Deep learning | PyTorch, TensorFlow |
+| Data and apps | Pandas, NumPy, FastAPI, Streamlit |
+| Practice | Testing, CI, Git |
 
-## ~/log
-
-```text
-$ git log --graph --oneline
-
-* (goal)         MS in Computer Science, abroad
-|
-* (HEAD -> main) Generative AI Intern · SureTrust
-* (tag: 2026)    Oracle Agentic AI Foundations Associate · Certified
-* (tag: 2026)    B.Tech CSE · Cooch Behar Govt. Engineering College · CGPA 8.4
-* Data Analytics Intern · Deloitte
-* AI Engineering Intern · Infosys Springboard
-```
-
-<br/>
-
-## ~/stack
-
-```yaml
-languages:        [Python, SQL]
-deep_learning:    [PyTorch, TensorFlow, LSTM]
-machine_learning: [scikit-learn, XGBoost, LightGBM]
-explainability:   [SHAP]
-data:             [Pandas, NumPy]
-apps_and_tools:   [Streamlit, Git, Google Colab]
-exploring:        [Generative AI, Agentic AI]
-```
-
-<br/>
-
-## ~/projects
-
-### ⚽ Flagship: TransferIQ
-
-Predicts football player market value, then explains each prediction with SHAP.
-
-```text
-                           ┌  LSTM    ┐
-player data ─▶ features ─▶├ XGBoost  ├─▶ market value ─▶ SHAP ─▶ Streamlit app
-                           └ LightGBM ┘
-```
-
-<kbd>LSTM</kbd> <kbd>XGBoost</kbd> <kbd>LightGBM</kbd> <kbd>SHAP</kbd> <kbd>Streamlit</kbd> · **[open repository →](https://github.com/BuildbyArindam/TRANSFRIQ)**
-
-<br/>
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-**🎓 [smart-attendance-system](https://github.com/BuildbyArindam/smart-attendance-system)**<br/>
-Smart attendance and sentiment analysis system, built as my B.Tech capstone.
-
-</td>
-<td width="50%" valign="top">
-
-**💧 [Smart-Water-Conservation-Assistant](https://github.com/BuildbyArindam/Smart-Water-Conservation-Assistant)**<br/>
-JavaScript-based assistant for tracking water conservation.<br/>
-<kbd>JavaScript</kbd>
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-**🧠 [MentalHealthSupport](https://github.com/BuildbyArindam/MentalHealthSupport)**<br/>
-Python project focused on mental health support tooling.<br/>
-<kbd>Python</kbd>
-
-</td>
-<td width="50%" valign="top">
-
-**📓 [Daily-Coding-Log](https://github.com/BuildbyArindam/Daily-Coding-Log)**<br/>
-A public log of daily DSA practice across multiple coding platforms.<br/>
-<kbd>Python</kbd> <kbd>C++</kbd> <kbd>Java</kbd> <kbd>SQL</kbd>
-
-</td>
-</tr>
-</table>
-
-<br/>
-
-## ~/telemetry
+## Consistency
 
 <div align="center">
-
-<img height="165" src="https://github-readme-stats-rho-seven-16.vercel.app/api?username=BuildbyArindam&show_icons=true&theme=radical&hide_border=true" alt="GitHub stats" />
-<img height="165" src="https://github-readme-stats-rho-seven-16.vercel.app/api/top-langs/?username=BuildbyArindam&layout=compact&theme=radical&hide_border=true" alt="Top languages" />
-
 <img src="./profile/streak.svg" alt="GitHub contribution streak" />
-
 </div>
 
-<br/>
-
-## ~/roadmap
-
-| ✅ Shipped | 🔨 In progress | 🧭 Next |
-|:--|:--|:--|
-| B.Tech in CSE (2026) | GenAI internship at SureTrust | MS in Computer Science, abroad |
-| Internships at Deloitte & Infosys Springboard | GRE preparation | Production-grade GenAI applications |
-| TransferIQ | Daily DSA practice | |
-| Oracle Agentic AI Foundations Associate | | |
-
-<br/>
-
-## ~/contact
-
-```bash
-$ ./contact.sh --open-to "Generative AI | Data Science | ML Engineering"
-```
-
-|  |  |
-|:--|:--|
-| 💼 **LinkedIn** | [arindam-mahapatra](https://www.linkedin.com/in/arindam-mahapatra-996305280/) |
-| 📧 **Email** | [mahapatraarindam4@gmail.com](mailto:mahapatraarindam4@gmail.com) |
-| 🐙 **GitHub** | [@BuildbyArindam](https://github.com/BuildbyArindam) |
-
 <details>
-<summary><sub>🥚 psst, click if you're curious</sub></summary>
-
-<br/>
+<summary>🥚 <code>>>> import this_profile</code></summary>
 
 ```text
->>> import this_profile
->>> this_profile.motto
 'Data tells the story. Models predict the next chapter.'
 ```
 
 </details>
-
-<br/>
-
-<div align="center">
-<sub><code>exit 0</code> · thanks for stopping by</sub>
-</div>
