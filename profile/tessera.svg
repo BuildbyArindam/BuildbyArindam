@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 460" width="900" height="460" role="img" aria-label="Tessera architecture: forecast feeds a planner that proposes; a policy gate of 13 rules approves, escalates to a human, or blocks; a worker re-checks before executing; every step is written to a hash-chained audit log.">
+<style>.f{stroke-dasharray:7 9;animation:flow .6s linear infinite}@keyframes flow{to{stroke-dashoffset:-16}}.s{animation:spin 9s linear infinite;transform-origin:450px 190px}@keyframes spin{to{transform:rotate(360deg)}}.r{animation:spin 6s linear infinite reverse}.g{animation:glow 1.6s ease-in-out infinite}@keyframes glow{50%{opacity:.25}}.scan{animation:scan 2s ease-in-out infinite alternate}@keyframes scan{to{transform:translateY(96px)}}@media (prefers-reduced-motion:reduce){.f,.s,.r,.g,.scan{animation:none}}</style>
+<rect x="1" y="1" width="898" height="458" rx="16" fill="#0d1117" stroke="#30363d" stroke-width="2"/>
+<path id="a" d="M150 190 H185" fill="none" stroke="#58a6ff" stroke-opacity=".25" stroke-width="6"/><path class="f" d="M150 190 H185" fill="none" stroke="#58a6ff" stroke-width="2"/>
+<path id="b" d="M315 190 H383" fill="none" stroke="#a371f7" stroke-opacity=".25" stroke-width="6"/><path class="f" d="M315 190 H383" fill="none" stroke="#a371f7" stroke-width="2"/>
+<path id="ok" d="M517 190 H600" fill="none" stroke="#3fb950" stroke-opacity=".25" stroke-width="6"/><path class="f" d="M517 190 H600" fill="none" stroke="#3fb950" stroke-width="2"/>
+<path id="es" d="M450 123 V66 H600" fill="none" stroke="#d29922" stroke-opacity=".25" stroke-width="6"/><path class="f" d="M450 123 V66 H600" fill="none" stroke="#d29922" stroke-width="2"/>
+<path id="hw" d="M665 91 V165" fill="none" stroke="#d29922" stroke-opacity=".25" stroke-width="6"/><path class="f" d="M665 91 V165" fill="none" stroke="#d29922" stroke-width="2"/>
+<path id="no" d="M450 257 V322 H600" fill="none" stroke="#f85149" stroke-opacity=".25" stroke-width="6"/><path class="f" d="M450 257 V322 H600" fill="none" stroke="#f85149" stroke-width="2"/>
+<path id="la" d="M700 215 V255 H872 V355 H749 V366" fill="none" stroke="#3fb950" stroke-opacity=".25" stroke-width="6"/><path class="f" d="M700 215 V255 H872 V355 H749 V366" fill="none" stroke="#3fb950" stroke-width="2"/>
+<path id="lb" d="M665 345 V366" fill="none" stroke="#f85149" stroke-opacity=".25" stroke-width="6"/><path class="f" d="M665 345 V366" fill="none" stroke="#f85149" stroke-width="2"/>
+<rect x="30" y="165" width="120" height="50" rx="11" fill="#161b22" stroke="#58a6ff" stroke-width="1.5"/><text x="90.0" y="187" text-anchor="middle" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="15" font-weight="700" fill="#f0f6fc">Forecast</text><text x="90.0" y="205" text-anchor="middle" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="11" fill="#58a6ff">cash flow</text>
+<rect x="185" y="165" width="130" height="50" rx="11" fill="#161b22" stroke="#a371f7" stroke-width="1.5"/><text x="250.0" y="187" text-anchor="middle" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="15" font-weight="700" fill="#f0f6fc">Planner</text><text x="250.0" y="205" text-anchor="middle" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="11" fill="#a371f7">LLM proposes</text>
+<rect x="600" y="165" width="130" height="50" rx="11" fill="#161b22" stroke="#3fb950" stroke-width="1.5"/><text x="665.0" y="187" text-anchor="middle" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="15" font-weight="700" fill="#f0f6fc">Worker</text><text x="665.0" y="205" text-anchor="middle" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="11" fill="#3fb950">re-checks, executes</text>
+<rect x="600" y="41" width="130" height="50" rx="11" fill="#161b22" stroke="#d29922" stroke-width="1.5"/><text x="665.0" y="63" text-anchor="middle" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="15" font-weight="700" fill="#f0f6fc">Human</text><text x="665.0" y="81" text-anchor="middle" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="11" fill="#d29922">one-tap decision</text>
+<rect x="600" y="295" width="130" height="50" rx="11" fill="#161b22" stroke="#f85149" stroke-width="1.5"/><text x="665.0" y="317" text-anchor="middle" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="15" font-weight="700" fill="#f0f6fc">Blocked</text><text x="665.0" y="335" text-anchor="middle" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="11" fill="#f85149">no money moves</text>
+<rect x="750" y="165" width="100" height="50" rx="11" fill="#161b22" stroke="#3fb950" stroke-width="1.5"/><text x="800.0" y="187" text-anchor="middle" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="15" font-weight="700" fill="#f0f6fc">Bank</text><text x="800.0" y="205" text-anchor="middle" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="11" fill="#3fb950">mock API</text>
+<path id="bk" d="M730 190 H750" fill="none" stroke="#3fb950" stroke-opacity=".25" stroke-width="6"/><path class="f" d="M730 190 H750" fill="none" stroke="#3fb950" stroke-width="2"/>
+<circle class="s" cx="450" cy="190" r="66" fill="none" stroke="#d29922" stroke-width="3" stroke-dasharray="26 12"/><circle class="s r" cx="450" cy="190" r="57" fill="none" stroke="#a371f7" stroke-width="1.5" stroke-dasharray="4 10"/><circle cx="450" cy="190" r="49" fill="#161b22"/>
+<g class="scan"><rect x="415" y="142" width="70" height="2" fill="#d29922" opacity=".7"/></g><text x="450" y="185" text-anchor="middle" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="15" font-weight="700" fill="#f0f6fc">Policy gate</text><text x="450" y="204" text-anchor="middle" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="11" fill="#d29922">deterministic</text>
+<rect class="g" style="animation-delay:0.00s" x="335" y="262" width="5" height="12" rx="2" fill="#d29922"/>
+<rect class="g" style="animation-delay:0.12s" x="343" y="262" width="5" height="12" rx="2" fill="#d29922"/>
+<rect class="g" style="animation-delay:0.24s" x="351" y="262" width="5" height="12" rx="2" fill="#d29922"/>
+<rect class="g" style="animation-delay:0.36s" x="359" y="262" width="5" height="12" rx="2" fill="#d29922"/>
+<rect class="g" style="animation-delay:0.48s" x="367" y="262" width="5" height="12" rx="2" fill="#d29922"/>
+<rect class="g" style="animation-delay:0.60s" x="375" y="262" width="5" height="12" rx="2" fill="#d29922"/>
+<rect class="g" style="animation-delay:0.72s" x="383" y="262" width="5" height="12" rx="2" fill="#d29922"/>
+<rect class="g" style="animation-delay:0.84s" x="391" y="262" width="5" height="12" rx="2" fill="#d29922"/>
+<rect class="g" style="animation-delay:0.96s" x="399" y="262" width="5" height="12" rx="2" fill="#d29922"/>
+<rect class="g" style="animation-delay:1.08s" x="407" y="262" width="5" height="12" rx="2" fill="#d29922"/>
+<rect class="g" style="animation-delay:1.20s" x="415" y="262" width="5" height="12" rx="2" fill="#d29922"/>
+<rect class="g" style="animation-delay:1.32s" x="423" y="262" width="5" height="12" rx="2" fill="#d29922"/>
+<rect class="g" style="animation-delay:1.44s" x="431" y="262" width="5" height="12" rx="2" fill="#d29922"/>
+<text x="383" y="290" text-anchor="middle" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="11" fill="#8b949e">13 rules</text>
+<text x="548" y="182" text-anchor="middle" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="11" font-weight="700" fill="#3fb950">APPROVE</text>
+<text x="525" y="58" text-anchor="middle" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="11" font-weight="700" fill="#d29922">ESCALATE</text>
+<text x="525" y="314" text-anchor="middle" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="11" font-weight="700" fill="#f85149">BLOCK</text>
+<circle r="4" fill="#58a6ff"><animateMotion dur="1.2s" begin="-0.00s" repeatCount="indefinite"><mpath href="#a"/></animateMotion></circle>
+<circle r="4" fill="#58a6ff"><animateMotion dur="1.2s" begin="-0.60s" repeatCount="indefinite"><mpath href="#a"/></animateMotion></circle>
+<circle r="5" fill="#a371f7"><animateMotion dur="1.4s" begin="-0.00s" repeatCount="indefinite"><mpath href="#b"/></animateMotion></circle>
+<circle r="5" fill="#a371f7"><animateMotion dur="1.4s" begin="-0.47s" repeatCount="indefinite"><mpath href="#b"/></animateMotion></circle>
+<circle r="5" fill="#a371f7"><animateMotion dur="1.4s" begin="-0.93s" repeatCount="indefinite"><mpath href="#b"/></animateMotion></circle>
+<circle r="6" fill="#3fb950"><animateMotion dur="1.6s" begin="-0.00s" repeatCount="indefinite"><mpath href="#ok"/></animateMotion></circle>
+<circle r="6" fill="#3fb950"><animateMotion dur="1.6s" begin="-0.53s" repeatCount="indefinite"><mpath href="#ok"/></animateMotion></circle>
+<circle r="6" fill="#3fb950"><animateMotion dur="1.6s" begin="-1.07s" repeatCount="indefinite"><mpath href="#ok"/></animateMotion></circle>
+<circle r="6" fill="#d29922"><animateMotion dur="3s" begin="-0.00s" repeatCount="indefinite"><mpath href="#es"/></animateMotion></circle>
+<circle r="6" fill="#d29922"><animateMotion dur="3s" begin="-1.50s" repeatCount="indefinite"><mpath href="#es"/></animateMotion></circle>
+<circle r="5" fill="#d29922"><animateMotion dur="2.6s" begin="-0.00s" repeatCount="indefinite"><mpath href="#hw"/></animateMotion></circle>
+<circle r="5" fill="#d29922"><animateMotion dur="2.6s" begin="-1.30s" repeatCount="indefinite"><mpath href="#hw"/></animateMotion></circle>
+<circle r="6" fill="#f85149"><animateMotion dur="2.4s" begin="-0.00s" repeatCount="indefinite"><mpath href="#no"/></animateMotion></circle>
+<circle r="6" fill="#f85149"><animateMotion dur="2.4s" begin="-1.20s" repeatCount="indefinite"><mpath href="#no"/></animateMotion></circle>
+<circle r="4" fill="#3fb950"><animateMotion dur="0.9s" begin="-0.00s" repeatCount="indefinite"><mpath href="#bk"/></animateMotion></circle>
+<circle r="4" fill="#3fb950"><animateMotion dur="4s" begin="-0.00s" repeatCount="indefinite"><mpath href="#la"/></animateMotion></circle>
+<circle r="4" fill="#3fb950"><animateMotion dur="4s" begin="-1.00s" repeatCount="indefinite"><mpath href="#la"/></animateMotion></circle>
+<circle r="4" fill="#3fb950"><animateMotion dur="4s" begin="-2.00s" repeatCount="indefinite"><mpath href="#la"/></animateMotion></circle>
+<circle r="4" fill="#3fb950"><animateMotion dur="4s" begin="-3.00s" repeatCount="indefinite"><mpath href="#la"/></animateMotion></circle>
+<circle r="4" fill="#f85149"><animateMotion dur="1.2s" begin="-0.00s" repeatCount="indefinite"><mpath href="#lb"/></animateMotion></circle>
+<text x="450" y="444" text-anchor="middle" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#8b949e">Hash-chained audit log: every decision is recorded</text>
+<rect x="40" y="368" width="58" height="50" rx="8" fill="#161b22" stroke="#3fb950"/><rect class="g" style="animation-delay:0.00s" x="44" y="372" width="50" height="42" rx="5" fill="#3fb950" opacity=".35"/><text x="69" y="398" text-anchor="middle" font-family="monospace" font-size="12" fill="#f0f6fc">#01</text>
+<line class="f" x1="98" y1="393" x2="125" y2="393" stroke="#3fb950" stroke-width="2"/>
+<rect x="125" y="368" width="58" height="50" rx="8" fill="#161b22" stroke="#3fb950"/><rect class="g" style="animation-delay:0.16s" x="129" y="372" width="50" height="42" rx="5" fill="#3fb950" opacity=".35"/><text x="154" y="398" text-anchor="middle" font-family="monospace" font-size="12" fill="#f0f6fc">#02</text>
+<line class="f" x1="183" y1="393" x2="210" y2="393" stroke="#3fb950" stroke-width="2"/>
+<rect x="210" y="368" width="58" height="50" rx="8" fill="#161b22" stroke="#3fb950"/><rect class="g" style="animation-delay:0.32s" x="214" y="372" width="50" height="42" rx="5" fill="#3fb950" opacity=".35"/><text x="239" y="398" text-anchor="middle" font-family="monospace" font-size="12" fill="#f0f6fc">#03</text>
+<line class="f" x1="268" y1="393" x2="295" y2="393" stroke="#3fb950" stroke-width="2"/>
+<rect x="295" y="368" width="58" height="50" rx="8" fill="#161b22" stroke="#3fb950"/><rect class="g" style="animation-delay:0.48s" x="299" y="372" width="50" height="42" rx="5" fill="#3fb950" opacity=".35"/><text x="324" y="398" text-anchor="middle" font-family="monospace" font-size="12" fill="#f0f6fc">#04</text>
+<line class="f" x1="353" y1="393" x2="380" y2="393" stroke="#3fb950" stroke-width="2"/>
+<rect x="380" y="368" width="58" height="50" rx="8" fill="#161b22" stroke="#3fb950"/><rect class="g" style="animation-delay:0.64s" x="384" y="372" width="50" height="42" rx="5" fill="#3fb950" opacity=".35"/><text x="409" y="398" text-anchor="middle" font-family="monospace" font-size="12" fill="#f0f6fc">#05</text>
+<line class="f" x1="438" y1="393" x2="465" y2="393" stroke="#3fb950" stroke-width="2"/>
+<rect x="465" y="368" width="58" height="50" rx="8" fill="#161b22" stroke="#3fb950"/><rect class="g" style="animation-delay:0.80s" x="469" y="372" width="50" height="42" rx="5" fill="#3fb950" opacity=".35"/><text x="494" y="398" text-anchor="middle" font-family="monospace" font-size="12" fill="#f0f6fc">#06</text>
+<line class="f" x1="523" y1="393" x2="550" y2="393" stroke="#3fb950" stroke-width="2"/>
+<rect x="550" y="368" width="58" height="50" rx="8" fill="#161b22" stroke="#3fb950"/><rect class="g" style="animation-delay:0.96s" x="554" y="372" width="50" height="42" rx="5" fill="#3fb950" opacity=".35"/><text x="579" y="398" text-anchor="middle" font-family="monospace" font-size="12" fill="#f0f6fc">#07</text>
+<line class="f" x1="608" y1="393" x2="635" y2="393" stroke="#3fb950" stroke-width="2"/>
+<rect x="635" y="368" width="58" height="50" rx="8" fill="#161b22" stroke="#3fb950"/><rect class="g" style="animation-delay:1.12s" x="639" y="372" width="50" height="42" rx="5" fill="#3fb950" opacity=".35"/><text x="664" y="398" text-anchor="middle" font-family="monospace" font-size="12" fill="#f0f6fc">#08</text>
+<line class="f" x1="693" y1="393" x2="720" y2="393" stroke="#3fb950" stroke-width="2"/>
+<rect x="720" y="368" width="58" height="50" rx="8" fill="#161b22" stroke="#3fb950"/><rect class="g" style="animation-delay:1.28s" x="724" y="372" width="50" height="42" rx="5" fill="#3fb950" opacity=".35"/><text x="749" y="398" text-anchor="middle" font-family="monospace" font-size="12" fill="#f0f6fc">#09</text>
+<line class="f" x1="778" y1="393" x2="805" y2="393" stroke="#3fb950" stroke-width="2"/>
+<rect x="805" y="368" width="58" height="50" rx="8" fill="#161b22" stroke="#3fb950"/><rect class="g" style="animation-delay:1.44s" x="809" y="372" width="50" height="42" rx="5" fill="#3fb950" opacity=".35"/><text x="834" y="398" text-anchor="middle" font-family="monospace" font-size="12" fill="#f0f6fc">#10</text>
+</svg>
