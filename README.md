@@ -74,10 +74,10 @@ A treasury agent for small businesses that work in several currencies. The plann
 'Data tells the story. Models predict the next chapter.'
 ```
 
-</details>
+<!-- </details>
 
 ## Profile views
 
 <div align="center">
-<img src="https://komarev.com/ghpvc/?username=BuildbyArindam&style=for-the-badge&color=1f6feb&label=PROFILE+VIEWS" alt="Profile view counter" />
+<img src="https://komarev.com/ghpvc/?username=BuildbyArindam&style=for-the-badge&color=1f6feb&label=PROFILE+VIEWS" alt="Profile view counter" /> -->
 </div>
